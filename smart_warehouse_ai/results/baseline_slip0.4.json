@@ -1,0 +1,1215 @@
+{
+  "episodes": 150,
+  "maps": [
+    "warehouse_a",
+    "warehouse_b",
+    "warehouse_c"
+  ],
+  "slip_probability": 0.4,
+  "success_rate": 1.0,
+  "mean_reward": 7.903,
+  "mean_steps": 29.03,
+  "mean_steps_successful": 29.03,
+  "results": [
+    {
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 45,
+      "total_reward": 7.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 22,
+      "total_reward": 9.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 28,
+      "total_reward": 7.5,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 30,
+      "total_reward": 6.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 40,
+      "total_reward": 7.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 19,
+      "total_reward": 9.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 10,
+      "success": true,
+      "steps": 30,
+      "total_reward": 6.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 11,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 12,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 13,
+      "success": true,
+      "steps": 32,
+      "total_reward": 8.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 14,
+      "success": true,
+      "steps": 30,
+      "total_reward": 8.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 15,
+      "success": true,
+      "steps": 35,
+      "total_reward": 6.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 16,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 17,
+      "success": true,
+      "steps": 31,
+      "total_reward": 5.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 18,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 19,
+      "success": true,
+      "steps": 17,
+      "total_reward": 11.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 20,
+      "success": true,
+      "steps": 35,
+      "total_reward": 7.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 21,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 22,
+      "success": true,
+      "steps": 46,
+      "total_reward": 3.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 23,
+      "success": true,
+      "steps": 20,
+      "total_reward": 10.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 24,
+      "success": true,
+      "steps": 30,
+      "total_reward": 6.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 25,
+      "success": true,
+      "steps": 31,
+      "total_reward": 7.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 26,
+      "success": true,
+      "steps": 45,
+      "total_reward": 4.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 27,
+      "success": true,
+      "steps": 42,
+      "total_reward": 5.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 28,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 29,
+      "success": true,
+      "steps": 21,
+      "total_reward": 10.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 30,
+      "success": true,
+      "steps": 37,
+      "total_reward": 7.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 31,
+      "success": true,
+      "steps": 22,
+      "total_reward": 10.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 32,
+      "success": true,
+      "steps": 28,
+      "total_reward": 9.5,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 33,
+      "success": true,
+      "steps": 32,
+      "total_reward": 6.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 34,
+      "success": true,
+      "steps": 31,
+      "total_reward": 7.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 35,
+      "success": true,
+      "steps": 32,
+      "total_reward": 7.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 36,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 37,
+      "success": true,
+      "steps": 30,
+      "total_reward": 7.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 38,
+      "success": true,
+      "steps": 22,
+      "total_reward": 10.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 39,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 40,
+      "success": true,
+      "steps": 39,
+      "total_reward": 6.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 41,
+      "success": true,
+      "steps": 43,
+      "total_reward": 6.5,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 42,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 43,
+      "success": true,
+      "steps": 25,
+      "total_reward": 9.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 44,
+      "success": true,
+      "steps": 22,
+      "total_reward": 11.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 45,
+      "success": true,
+      "steps": 20,
+      "total_reward": 10.3,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 46,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.1,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 47,
+      "success": true,
+      "steps": 14,
+      "total_reward": 11.9,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 48,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.7,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_a",
+      "seed": 49,
+      "success": true,
+      "steps": 23,
+      "total_reward": 10.5,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 38,
+      "total_reward": 5.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 26,
+      "total_reward": 8.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 27,
+      "total_reward": 6.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 40,
+      "total_reward": 5.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 26,
+      "total_reward": 6.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 44,
+      "total_reward": 3.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 40,
+      "total_reward": 4.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 21,
+      "total_reward": 10.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 10,
+      "success": true,
+      "steps": 35,
+      "total_reward": 5.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 11,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 12,
+      "success": true,
+      "steps": 27,
+      "total_reward": 8.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 13,
+      "success": true,
+      "steps": 33,
+      "total_reward": 7.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 14,
+      "success": true,
+      "steps": 30,
+      "total_reward": 6.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 15,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 16,
+      "success": true,
+      "steps": 30,
+      "total_reward": 9.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 17,
+      "success": true,
+      "steps": 33,
+      "total_reward": 6.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 18,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 19,
+      "success": true,
+      "steps": 19,
+      "total_reward": 11.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 20,
+      "success": true,
+      "steps": 29,
+      "total_reward": 7.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 21,
+      "success": true,
+      "steps": 28,
+      "total_reward": 8.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 22,
+      "success": true,
+      "steps": 43,
+      "total_reward": 4.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 23,
+      "success": true,
+      "steps": 26,
+      "total_reward": 8.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 24,
+      "success": true,
+      "steps": 48,
+      "total_reward": 1.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 25,
+      "success": true,
+      "steps": 30,
+      "total_reward": 7.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 26,
+      "success": true,
+      "steps": 46,
+      "total_reward": 5.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 27,
+      "success": true,
+      "steps": 48,
+      "total_reward": 2.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 28,
+      "success": true,
+      "steps": 17,
+      "total_reward": 11.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 29,
+      "success": true,
+      "steps": 20,
+      "total_reward": 10.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 30,
+      "success": true,
+      "steps": 36,
+      "total_reward": 5.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 31,
+      "success": true,
+      "steps": 22,
+      "total_reward": 10.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 32,
+      "success": true,
+      "steps": 29,
+      "total_reward": 9.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 33,
+      "success": true,
+      "steps": 31,
+      "total_reward": 5.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 34,
+      "success": true,
+      "steps": 28,
+      "total_reward": 7.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 35,
+      "success": true,
+      "steps": 32,
+      "total_reward": 6.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 36,
+      "success": true,
+      "steps": 33,
+      "total_reward": 4.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 37,
+      "success": true,
+      "steps": 31,
+      "total_reward": 7.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 38,
+      "success": true,
+      "steps": 27,
+      "total_reward": 7.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 39,
+      "success": true,
+      "steps": 22,
+      "total_reward": 10.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 40,
+      "success": true,
+      "steps": 33,
+      "total_reward": 6.8,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 41,
+      "success": true,
+      "steps": 39,
+      "total_reward": 5.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 42,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 43,
+      "success": true,
+      "steps": 25,
+      "total_reward": 9.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 44,
+      "success": true,
+      "steps": 24,
+      "total_reward": 10.2,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 45,
+      "success": true,
+      "steps": 27,
+      "total_reward": 10.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 46,
+      "success": true,
+      "steps": 31,
+      "total_reward": 8.0,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 47,
+      "success": true,
+      "steps": 17,
+      "total_reward": 11.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 48,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.6,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_b",
+      "seed": 49,
+      "success": true,
+      "steps": 32,
+      "total_reward": 7.4,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 27,
+      "total_reward": 8.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 28,
+      "total_reward": 7.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 38,
+      "total_reward": 6.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 29,
+      "total_reward": 5.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 40,
+      "total_reward": 6.95,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 23,
+      "total_reward": 9.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 10,
+      "success": true,
+      "steps": 42,
+      "total_reward": 6.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 11,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.95,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 12,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 13,
+      "success": true,
+      "steps": 31,
+      "total_reward": 6.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 14,
+      "success": true,
+      "steps": 40,
+      "total_reward": 4.95,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 15,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 16,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 17,
+      "success": true,
+      "steps": 27,
+      "total_reward": 6.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 18,
+      "success": true,
+      "steps": 26,
+      "total_reward": 7.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 19,
+      "success": true,
+      "steps": 17,
+      "total_reward": 10.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 20,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 21,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 22,
+      "success": true,
+      "steps": 53,
+      "total_reward": 3.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 23,
+      "success": true,
+      "steps": 20,
+      "total_reward": 9.95,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 24,
+      "success": true,
+      "steps": 46,
+      "total_reward": 0.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 25,
+      "success": true,
+      "steps": 29,
+      "total_reward": 7.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 26,
+      "success": true,
+      "steps": 47,
+      "total_reward": 4.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 27,
+      "success": true,
+      "steps": 48,
+      "total_reward": 2.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 28,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 29,
+      "success": true,
+      "steps": 21,
+      "total_reward": 11.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 30,
+      "success": true,
+      "steps": 23,
+      "total_reward": 9.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 31,
+      "success": true,
+      "steps": 20,
+      "total_reward": 10.95,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 32,
+      "success": true,
+      "steps": 29,
+      "total_reward": 7.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 33,
+      "success": true,
+      "steps": 31,
+      "total_reward": 5.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 34,
+      "success": true,
+      "steps": 28,
+      "total_reward": 7.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 35,
+      "success": true,
+      "steps": 37,
+      "total_reward": 6.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 36,
+      "success": true,
+      "steps": 36,
+      "total_reward": 5.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 37,
+      "success": true,
+      "steps": 30,
+      "total_reward": 4.95,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 38,
+      "success": true,
+      "steps": 23,
+      "total_reward": 9.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 39,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 40,
+      "success": true,
+      "steps": 34,
+      "total_reward": 6.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 41,
+      "success": true,
+      "steps": 53,
+      "total_reward": 3.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 42,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 43,
+      "success": true,
+      "steps": 22,
+      "total_reward": 8.75,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 44,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 45,
+      "success": true,
+      "steps": 23,
+      "total_reward": 10.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 46,
+      "success": true,
+      "steps": 29,
+      "total_reward": 8.55,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 47,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.15,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 48,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.35,
+      "trajectory": []
+    },
+    {
+      "map": "warehouse_c",
+      "seed": 49,
+      "success": true,
+      "steps": 29,
+      "total_reward": 7.55,
+      "trajectory": []
+    }
+  ]
+}
