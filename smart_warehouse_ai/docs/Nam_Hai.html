@@ -1,0 +1,134 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Nhóm 21 • Smart Warehouse AI</title><style>@page{size:960pt 540pt;margin:0}body{background:#eee;margin:0}section{position:relative;width:960pt;height:540pt;background:white;margin:12pt auto;break-after:page}div{position:absolute;font-family:Lato,Arial,sans-serif;line-height:1.18}@media print{section{margin:0}}</style>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    BÀI TOÁN</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Robot nên đi hướng nào khi có thể trượt?</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">01</div>
+<div contenteditable style="left:48.0pt;top:180.0pt;width:810.0pt;font-size:27pt;color:#00756d;font-weight:700">Từ tìm đường ngắn nhất bằng BFS đến tối đa hóa tổng thưởng kỳ vọng bằng Value Iteration</div>
+<div contenteditable style="left:48.0pt;top:354.0pt;width:840.0pt;font-size:20pt;color:#132b40;font-weight:400">Nguyễn Đức Hải     •     Lê Mậu Nam     •     Hoàng Trung Kiên</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    MÔI TRƯỜNG</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Robot có 100 bước để lấy hàng và giao tới đích</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">02</div>
+<div contenteditable style="left:48.0pt;top:165.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Nhiệm vụ</div>
+<div contenteditable style="left:270.0pt;top:165.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Robot xuất phát tại S, nhận hàng ở P rồi giao tại G. Đi qua G khi chưa có hàng vẫn phải tiếp tục.</div>
+<div contenteditable style="left:48.0pt;top:265.5pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Chuyển động</div>
+<div contenteditable style="left:270.0pt;top:265.5pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Robot chọn một trong bốn hướng. Với xác suất trượt 20%, lệnh đi lên đưa robot lên 80%, sang trái 10% hoặc sang phải 10%.</div>
+<div contenteditable style="left:48.0pt;top:366.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Phần thưởng</div>
+<div contenteditable style="left:270.0pt;top:366.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Mỗi bước mất 0,10 điểm. Va tường khiến robot đứng yên và mất thêm 0,50. Nhặt hàng được 2 điểm, giao hàng được 10 điểm.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    NGUYỄN ĐỨC HẢI   /   BFS</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">BFS tìm lại đường sau mỗi bước</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">03</div>
+<div contenteditable style="left:48.0pt;top:165.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Chọn đích</div>
+<div contenteditable style="left:270.0pt;top:165.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Khi chưa có hàng, robot tìm đường tới P. Sau khi lấy hàng, robot chuyển đích sang G.</div>
+<div contenteditable style="left:48.0pt;top:265.5pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Tìm đường</div>
+<div contenteditable style="left:270.0pt;top:265.5pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Duyệt các ô theo từng lớp bằng hàng đợi FIFO, bỏ qua tường và ô đã thăm. Mỗi ô lưu hướng đi đầu tiên của đường tới nó.</div>
+<div contenteditable style="left:48.0pt;top:366.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Lập lại kế hoạch</div>
+<div contenteditable style="left:270.0pt;top:366.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Robot thực hiện một lệnh rồi quan sát vị trí mới. Mỗi lần tìm tốn O(V + E) thời gian và O(V) bộ nhớ với V ô trống và E cạnh nối.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    NGUYỄN ĐỨC HẢI   /   PHÂN TÍCH</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Khi trượt 70%, BFS va tường 69 lần trong một lượt</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">04</div>
+<div contenteditable style="left:48.0pt;top:165.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Kho A, seed 0</div>
+<div contenteditable style="left:270.0pt;top:165.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Robot dùng hết 100 bước mà chưa tới P. Tổng thưởng là −43,75. Riêng 69 lần va chạm khiến robot mất thêm 34,50 điểm.</div>
+<div contenteditable style="left:48.0pt;top:265.5pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Nguyên nhân</div>
+<div contenteditable style="left:270.0pt;top:265.5pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">BFS giả định robot đi đúng hướng. Trong cấu hình này, xác suất đi thẳng chỉ là 30%, còn mỗi hướng vuông góc là 35%.</div>
+<div contenteditable style="left:48.0pt;top:366.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Hướng cải tiến</div>
+<div contenteditable style="left:270.0pt;top:366.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Với mỗi lệnh, tính cả ba kết quả có thể xảy ra. Một lệnh có đường đi dự kiến dài hơn vẫn có thể đem lại nhiều điểm hơn.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    LÊ MẬU NAM   /   MDP</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Cùng một ô có thể cần những hành động khác nhau</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">05</div>
+<div contenteditable style="left:48.0pt;top:165.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Trạng thái</div>
+<div contenteditable style="left:270.0pt;top:165.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Mỗi trạng thái gồm hàng, cột và cờ mang hàng. Số bước còn lại xác định lớp chính sách cần tra. Khi giao xong, giá trị tương lai bằng 0.</div>
+<div contenteditable style="left:48.0pt;top:265.5pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Xác suất</div>
+<div contenteditable style="left:270.0pt;top:265.5pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Với xác suất trượt p, ba hướng vật lý có xác suất 1 − p, p/2 và p/2. Mô hình tính cả trường hợp nhiều hướng cùng dẫn đến va tường.</div>
+<div contenteditable style="left:48.0pt;top:366.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Khoảng cách</div>
+<div contenteditable style="left:270.0pt;top:366.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Nếu không đổi giai đoạn, mỗi ô tiến gần mục tiêu theo khoảng cách Manhattan được 0,15 điểm, mỗi ô đi xa mất 0,15 điểm. Bước lấy hàng bỏ qua khoản này.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    LÊ MẬU NAM   /   VALUE ITERATION</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Tính giá trị từ bước cuối cùng trở về đầu</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">06</div>
+<div contenteditable style="left:48.0pt;top:156.0pt;width:855.0pt;font-size:24pt;color:#00756d;font-weight:700">V(h, s) = max(a)  Σ(s′) P(s′ | s, a) × [R(s, a, s′) + V(h − 1, s′)]</div>
+<div contenteditable style="left:48.0pt;top:237.0pt;width:837.0pt;font-size:20pt;color:#132b40;font-weight:400">Khi hết bước, V₀ = 0. Với mỗi h từ 1 đến 100, tính tổng có trọng số theo ba hướng cho từng lệnh, rồi lưu lệnh có kỳ vọng cao nhất.</div>
+<div contenteditable style="left:48.0pt;top:351.0pt;width:837.0pt;font-size:20pt;color:#132b40;font-weight:400">Ví dụ khi còn một bước, robot mang hàng ở ngay cạnh G. Nếu đi đúng hướng chắc chắn, lệnh đi tới G đem lại 10 − 0,10 + 0,15 = 10,05 điểm.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    LÊ MẬU NAM   /   CÀI ĐẶT</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Robot chỉ cần tra bảng khi chọn hành động</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">07</div>
+<div contenteditable style="left:48.0pt;top:165.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">reset(obs)</div>
+<div contenteditable style="left:270.0pt;top:165.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Đọc bản đồ, phần thưởng, xác suất trượt và thời hạn. Tính trước kết quả bốn hướng vật lý cho từng trạng thái rồi xây bảng hành động.</div>
+<div contenteditable style="left:48.0pt;top:265.5pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">act(obs)</div>
+<div contenteditable style="left:270.0pt;top:265.5pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Tra bảng theo số bước còn lại, vị trí và trạng thái mang hàng. Chi phí mỗi lần tra là O(1) trung bình. Agent không cần biết seed.</div>
+<div contenteditable style="left:48.0pt;top:366.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Tài nguyên</div>
+<div contenteditable style="left:270.0pt;top:366.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Với H bước, S trạng thái và 4 lệnh, thời gian lập kế hoạch là O(H × S × 4). Bảng hành động chiếm O(H × S) cho mỗi cấu hình. Không cần dữ liệu huấn luyện.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    KIỂM TRA BAN ĐẦU   /   3 KHO × 10 SEED</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Khi trượt 20%, cả hai cách đều giao đủ 30 lượt</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">08</div>
+<div contenteditable style="left:48.0pt;top:159.0pt;width:213.0pt;font-size:16pt;color:#00756d;font-weight:700">Thuật toán</div>
+<div contenteditable style="left:261.0pt;top:159.0pt;width:156.0pt;font-size:16pt;color:#00756d;font-weight:700">Thành công</div>
+<div contenteditable style="left:417.0pt;top:159.0pt;width:162.0pt;font-size:16pt;color:#00756d;font-weight:700">Thưởng TB</div>
+<div contenteditable style="left:579.0pt;top:159.0pt;width:147.0pt;font-size:16pt;color:#00756d;font-weight:700">Bước TB</div>
+<div contenteditable style="left:726.0pt;top:159.0pt;width:204.0pt;font-size:16pt;color:#00756d;font-weight:700">Bước TB khi đạt</div>
+<div contenteditable style="left:48.0pt;top:211.79999999999998pt;width:213.0pt;font-size:20pt;color:#00756d;font-weight:700">BFS</div>
+<div contenteditable style="left:261.0pt;top:211.79999999999998pt;width:156.0pt;font-size:20pt;color:#132b40;font-weight:400">30/30</div>
+<div contenteditable style="left:417.0pt;top:211.79999999999998pt;width:162.0pt;font-size:20pt;color:#132b40;font-weight:400">11,163</div>
+<div contenteditable style="left:579.0pt;top:211.79999999999998pt;width:147.0pt;font-size:20pt;color:#132b40;font-weight:400">18,37</div>
+<div contenteditable style="left:726.0pt;top:211.79999999999998pt;width:204.0pt;font-size:20pt;color:#132b40;font-weight:400">18,37</div>
+<div contenteditable style="left:48.0pt;top:264.59999999999997pt;width:213.0pt;font-size:20pt;color:#00756d;font-weight:700">Value Iteration</div>
+<div contenteditable style="left:261.0pt;top:264.59999999999997pt;width:156.0pt;font-size:20pt;color:#132b40;font-weight:400">30/30</div>
+<div contenteditable style="left:417.0pt;top:264.59999999999997pt;width:162.0pt;font-size:20pt;color:#132b40;font-weight:400">11,317</div>
+<div contenteditable style="left:579.0pt;top:264.59999999999997pt;width:147.0pt;font-size:20pt;color:#132b40;font-weight:400">18,33</div>
+<div contenteditable style="left:726.0pt;top:264.59999999999997pt;width:204.0pt;font-size:20pt;color:#132b40;font-weight:400">18,33</div>
+<div contenteditable style="left:48.0pt;top:393.0pt;width:840.0pt;font-size:18pt;color:#486175;font-weight:400">Với seed 0–9 trên mỗi kho và giới hạn 100 bước, Value Iteration tăng 0,154 điểm trung bình. Chênh lệch số bước rất nhỏ trong mẫu này.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    KIỂM TRA BAN ĐẦU   /   3 KHO × 10 SEED</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Khi trượt 70%, Value Iteration giao thêm 9 lượt</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">09</div>
+<div contenteditable style="left:48.0pt;top:159.0pt;width:213.0pt;font-size:16pt;color:#00756d;font-weight:700">Thuật toán</div>
+<div contenteditable style="left:261.0pt;top:159.0pt;width:156.0pt;font-size:16pt;color:#00756d;font-weight:700">Thành công</div>
+<div contenteditable style="left:417.0pt;top:159.0pt;width:162.0pt;font-size:16pt;color:#00756d;font-weight:700">Thưởng TB</div>
+<div contenteditable style="left:579.0pt;top:159.0pt;width:147.0pt;font-size:16pt;color:#00756d;font-weight:700">Bước TB</div>
+<div contenteditable style="left:726.0pt;top:159.0pt;width:204.0pt;font-size:16pt;color:#00756d;font-weight:700">Bước TB khi đạt</div>
+<div contenteditable style="left:48.0pt;top:211.79999999999998pt;width:213.0pt;font-size:20pt;color:#00756d;font-weight:700">BFS</div>
+<div contenteditable style="left:261.0pt;top:211.79999999999998pt;width:156.0pt;font-size:20pt;color:#132b40;font-weight:400">19/30</div>
+<div contenteditable style="left:417.0pt;top:211.79999999999998pt;width:162.0pt;font-size:20pt;color:#132b40;font-weight:400">−15,567</div>
+<div contenteditable style="left:579.0pt;top:211.79999999999998pt;width:147.0pt;font-size:20pt;color:#132b40;font-weight:400">76,20</div>
+<div contenteditable style="left:726.0pt;top:211.79999999999998pt;width:204.0pt;font-size:20pt;color:#132b40;font-weight:400">62,42</div>
+<div contenteditable style="left:48.0pt;top:264.59999999999997pt;width:213.0pt;font-size:20pt;color:#00756d;font-weight:700">Value Iteration</div>
+<div contenteditable style="left:261.0pt;top:264.59999999999997pt;width:156.0pt;font-size:20pt;color:#132b40;font-weight:400">28/30</div>
+<div contenteditable style="left:417.0pt;top:264.59999999999997pt;width:162.0pt;font-size:20pt;color:#132b40;font-weight:400">−3,707</div>
+<div contenteditable style="left:579.0pt;top:264.59999999999997pt;width:147.0pt;font-size:20pt;color:#132b40;font-weight:400">61,03</div>
+<div contenteditable style="left:726.0pt;top:264.59999999999997pt;width:204.0pt;font-size:20pt;color:#132b40;font-weight:400">58,25</div>
+<div contenteditable style="left:48.0pt;top:393.0pt;width:840.0pt;font-size:18pt;color:#486175;font-weight:400">Cùng bộ seed 0–9 và giới hạn 100 bước. Tỷ lệ thành công tăng từ 63,33% lên 93,33%. Hai thuật toán vẫn có tổng thưởng trung bình âm.</div>
+</section>
+<section>
+<div contenteditable style="left:48.0pt;top:27.0pt;width:849.0pt;font-size:14pt;color:#00756d;font-weight:700">NHÓM 21  •  INT3401    /    GIỚI HẠN VÀ KẾT LUẬN</div>
+<div contenteditable style="left:46.5pt;top:72.0pt;width:885.0pt;font-size:31pt;color:#132b40;font-weight:700">Tối đa hóa điểm kỳ vọng vẫn có thể dẫn tới hết giờ</div>
+<div contenteditable style="left:48.0pt;top:489.0pt;width:750.0pt;font-size:12pt;color:#486175;font-weight:700">SMART WAREHOUSE AI CHALLENGE</div>
+<div contenteditable style="left:858.0pt;top:489.0pt;width:54.0pt;font-size:13pt;color:#00756d;font-weight:700">10</div>
+<div contenteditable style="left:48.0pt;top:165.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Kho C, seed 8</div>
+<div contenteditable style="left:270.0pt;top:165.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Ở mức trượt 70%, Value Iteration nhặt hàng ở bước 4 nhưng va tường 25 lần. Robot dừng tại (5, 7), cách đích 5 ô sau 100 bước.</div>
+<div contenteditable style="left:48.0pt;top:265.5pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Đánh đổi</div>
+<div contenteditable style="left:270.0pt;top:265.5pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">Agent chọn lệnh theo tổng thưởng kỳ vọng. Nếu ưu tiên giao đúng hạn, có thể thử tối đa hóa xác suất giao trước rồi dùng điểm để phân xử khi hòa.</div>
+<div contenteditable style="left:48.0pt;top:366.0pt;width:216.0pt;font-size:20pt;color:#00756d;font-weight:700">Kết luận</div>
+<div contenteditable style="left:270.0pt;top:366.0pt;width:627.0pt;font-size:19pt;color:#132b40;font-weight:400">BFS đủ tốt ở mức trượt mặc định trên bộ thử này. Khi trượt tăng, việc tính xác suất giúp giảm số lượt hết giờ. Cần kiểm tra thêm trên bản đồ mới.</div>
+</section>

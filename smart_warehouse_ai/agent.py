@@ -1,100 +1,78 @@
-"""SMART WAREHOUSE AI CHALLENGE - BASELINE AGENT
+"""Finite-horizon Value Iteration for Smart Warehouse. Python 3.9+, standalone."""
+from functools import lru_cache
 
-Phương pháp: BFS (tìm kiếm theo chiều rộng) + replan ở MỖI bước.
-
-Ý tưởng:
-  - Mục tiêu hiện tại: P nếu chưa mang hàng (carrying = False), G nếu đã mang hàng.
-  - Tìm đường ngắn nhất (theo số bước) từ vị trí hiện tại đến mục tiêu, coi
-    ô '#' là vật cản và coi môi trường là XÁC ĐỊNH (bỏ qua xác suất trượt).
-  - Chỉ thực hiện hành động đầu tiên của đường đi. Nếu robot bị trượt sang ô
-    khác, bước sau BFS tự tính lại từ vị trí mới (không cần nhớ kế hoạch cũ).
-
-Ưu điểm : đơn giản, nhanh, luôn tìm được đường ngắn nhất nếu tồn tại.
-Nhược điểm: không xét rủi ro trượt (ví dụ đi sát tường/hành lang hẹp dễ bị
-            va chạm và bị phạt), không tối ưu theo kỳ vọng reward.
-
-Agent là không trạng thái (stateless) nên không phụ thuộc seed hay bản đồ cụ thể.
-Chỉ dùng thư viện chuẩn của Python.
-"""
-from collections import deque
-
-ACTIONS = ('UP', 'RIGHT', 'DOWN', 'LEFT')
-
-# (d_row, d_col) của từng hành động. Hàng tăng dần xuống dưới, cột tăng dần sang phải.
-DELTAS = {
-    'UP': (-1, 0),
-    'RIGHT': (0, 1),
-    'DOWN': (1, 0),
-    'LEFT': (0, -1),
-}
+# Clockwise ordering makes index +/- 1 the two perpendicular directions.
+ACTIONS = ("UP", "RIGHT", "DOWN", "LEFT")
+DELTAS = ((-1, 0), (0, 1), (1, 0), (0, -1))
 
 
-def _to_rc(value):
-    """Chuyển vị trí về dạng (row, col), chấp nhận tuple/list hoặc dict."""
-    if isinstance(value, dict):
-        r = value.get('row', value.get('r'))
-        c = value.get('col', value.get('column', value.get('c')))
-        return int(r), int(c)
-    return int(value[0]), int(value[1])
-
-
-def _is_wall(grid, r, c):
-    """Ô (r, c) là vật cản? grid có thể là list[str] hoặc list[list[str]]."""
-    return grid[r][c] == '#'
-
-
-def bfs_first_action(grid, start, target):
-    """Trả về hành động đầu tiên trên đường ngắn nhất start -> target.
-
-    Trả về None nếu start == target hoặc không có đường đi.
-    """
-    if start == target:
-        return None
-    rows, cols = len(grid), len(grid[0])
-    # first[(r, c)] = hành động đầu tiên dẫn tới ô đó từ start
-    first = {start: None}
-    queue = deque([start])
-    while queue:
-        r, c = queue.popleft()
-        for action in ACTIONS:  # thứ tự cố định -> kết quả tái lập được
-            dr, dc = DELTAS[action]
+def _model(grid, pickup, goal, rewards):
+    """Precompute the four physical moves once per nonterminal state."""
+    step, collision, collect, deliver, weight = rewards
+    states = [(r, c, loaded) for r, row in enumerate(grid)
+              for c, cell in enumerate(row) if cell != "#"
+              for loaded in (False, True)]
+    terminal = (*goal, True)
+    states.remove(terminal)
+    states.append(terminal)  # Last value stays zero for all horizons.
+    index = {state: i for i, state in enumerate(states)}
+    moves = []
+    for r, c, loaded in states[:-1]:
+        tr, tc = goal if loaded else pickup
+        before = abs(r - tr) + abs(c - tc)
+        row = []
+        for dr, dc in DELTAS:
             nr, nc = r + dr, c + dc
-            if not (0 <= nr < rows and 0 <= nc < cols):
-                continue
-            if _is_wall(grid, nr, nc) or (nr, nc) in first:
-                continue
-            first[(nr, nc)] = action if (r, c) == start else first[(r, c)]
-            if (nr, nc) == target:
-                return first[(nr, nc)]
-            queue.append((nr, nc))
-    return None
+            reward = step
+            if not (0 <= nr < len(grid) and 0 <= nc < len(grid[0])) or grid[nr][nc] == "#":
+                nr, nc = r, c
+                reward += collision
+            cargo = loaded or (nr, nc) == pickup
+            if cargo != loaded:
+                reward += collect  # No distance bonus on the pickup step.
+            else:
+                reward += weight * (before - abs(nr - tr) - abs(nc - tc))
+            successor = nr, nc, cargo
+            if successor == terminal:
+                reward += deliver
+            row.append((index[successor], reward))
+        moves.append(row)
+    return index, moves
+
+
+@lru_cache(maxsize=12)
+def _plan(grid, pickup, goal, rewards, slip, horizon):
+    """V_0=0. Store optimal actions by remaining time, only two value layers."""
+    index, moves = _model(grid, pickup, goal, rewards)
+    straight, side = 1 - slip, slip / 2
+    values = [0.0] * len(index)
+    policy = [None]
+    for _ in range(horizon):
+        updated = [0.0] * len(index)
+        choices = bytearray(len(moves))
+        for i, directions in enumerate(moves):
+            # Each physical outcome contributes immediate + future reward.
+            up, right, down, left = [reward + values[j] for j, reward in directions]
+            horizontal = side * (left + right)
+            vertical = side * (up + down)
+            q = (straight * up + horizontal, straight * right + vertical,
+                 straight * down + horizontal, straight * left + vertical)
+            updated[i] = max(q)
+            choices[i] = q.index(updated[i])
+        values = updated
+        policy.append(bytes(choices))
+    return index, tuple(policy)
 
 
 class Agent:
-    """Baseline: BFS đường ngắn nhất, replan mỗi bước."""
-
-    def __init__(self):
-        pass
-
     def reset(self, obs):
-        """Gọi đầu mỗi episode. Baseline không giữ trạng thái nên không cần làm gì."""
-        self.last_observation = obs
+        rewards = obs["rewards"]
+        self.index, self.policy = _plan(
+            tuple(map(tuple, obs["grid"])), tuple(obs["pickup"]), tuple(obs["goal"]),
+            tuple(rewards[k] for k in ("step", "collision", "pickup", "delivery", "shaping_weight")),
+            obs["slip_probability"], obs["steps_remaining"])
 
     def act(self, obs):
-        grid = obs['grid']
-        pos = _to_rc(obs['position'])
-        # Chưa mang hàng -> đi tới P; đã mang hàng -> đi tới G
-        target = _to_rc(obs['goal'] if obs['carrying'] else obs['pickup'])
-
-        action = bfs_first_action(grid, pos, target)
-        if action is not None:
-            return action
-
-        # Dự phòng (không có đường đi / đã ở mục tiêu): chọn hành động hợp lệ đầu tiên
-        rows, cols = len(grid), len(grid[0])
-        for a in ACTIONS:
-            dr, dc = DELTAS[a]
-            nr, nc = pos[0] + dr, pos[1] + dc
-            if 0 <= nr < rows and 0 <= nc < cols and not _is_wall(grid, nr, nc):
-                return a
-        return 'UP'
+        state = (*obs["position"], obs["carrying"])
+        remaining = obs["steps_remaining"]
+        return ACTIONS[self.policy[remaining][self.index[state]]]
