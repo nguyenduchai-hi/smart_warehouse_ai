@@ -35,7 +35,18 @@ class EnvironmentTests(unittest.TestCase):
     def test_student_agent_protocol(self):
         cls = load_agent(Path(__file__).resolve().parents[1] / 'agent.py')
         output = run_episode(cls, map_name='warehouse_a', seed=0, slip_probability=0)
-        self.assertEqual(output['steps'], 100)  # placeholder action UP
+        self.assertTrue(output['success'])
+        self.assertLessEqual(output['steps'], 100)
+        self.assertEqual(len(output['trajectory']), output['steps'] + 1)
+        self.assertTrue(all(t['action'] in ACTIONS for t in output['trajectory'][1:]))
+
+    def test_placeholder_timeout(self):
+        # Preserve the original timeout check with the actual placeholder.
+        class UpAgent:
+            def reset(self, obs): pass
+            def act(self, obs): return 'UP'
+        output = run_episode(UpAgent, map_name='warehouse_a', seed=0, slip_probability=0)
+        self.assertEqual(output['steps'], 100)
         self.assertFalse(output['success'])
         self.assertEqual(len(output['trajectory']), 101)
 
