@@ -1,0 +1,18 @@
+test_arbitrary_agent_supported_without_algorithm_argument (test_environment.EnvironmentTests.test_arbitrary_agent_supported_without_algorithm_argument) ... ok
+test_invalid_action_fails (test_environment.EnvironmentTests.test_invalid_action_fails) ... ok
+test_maps (test_environment.EnvironmentTests.test_maps) ... ok
+test_pickup_and_delivery (test_environment.EnvironmentTests.test_pickup_and_delivery) ... ok
+test_placeholder_timeout (test_environment.EnvironmentTests.test_placeholder_timeout) ... ok
+test_seed_reproducibility (test_environment.EnvironmentTests.test_seed_reproducibility) ... ok
+test_student_agent_protocol (test_environment.EnvironmentTests.test_student_agent_protocol) ... ok
+test_transition_distribution (test_environment.EnvironmentTests.test_transition_distribution) ... ok
+test_bfs_replans_and_switches_target (test_planning.PlanningTests.test_bfs_replans_and_switches_target) ... ok
+test_both_agents_without_slip (test_planning.PlanningTests.test_both_agents_without_slip) ... ok
+test_policy_against_engine (test_planning.PlanningTests.test_policy_against_engine) ... ok
+test_replay (test_planning.PlanningTests.test_replay) ... ok
+test_terminal_reward_is_paid_once (test_planning.PlanningTests.test_terminal_reward_is_paid_once) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.057s
+
+OK
