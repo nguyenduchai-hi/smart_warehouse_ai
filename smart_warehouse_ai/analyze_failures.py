@@ -75,7 +75,7 @@ def main():
 
     out = ROOT / 'results'
     out.mkdir(exist_ok=True)
-    path = out / f'failure_analysis_slip{args.slip}.csv'
+        path = out / f'failure_analysis_{Path(args.agent).stem}_slip{args.slip}.csv'
     with open(path, 'w', newline='', encoding='utf8') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()
