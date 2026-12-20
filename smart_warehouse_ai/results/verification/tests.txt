@@ -1,3 +1,13 @@
+test_bellman_matches_engine (test_cross_checks.HaiReviewsValueIteration.test_bellman_matches_engine) ... ok
+test_delivery_reward_once (test_cross_checks.HaiReviewsValueIteration.test_delivery_reward_once) ... ok
+test_new_map_and_seed (test_cross_checks.HaiReviewsValueIteration.test_new_map_and_seed) ... ok
+test_no_path_returns_valid_action (test_cross_checks.KienReviewsBFS.test_no_path_returns_valid_action) ... ok
+test_replan_and_change_target (test_cross_checks.KienReviewsBFS.test_replan_and_change_target) ... ok
+test_replay_after_slip (test_cross_checks.KienReviewsBFS.test_replay_after_slip) ... ok
+test_shortest_path_on_three_maps (test_cross_checks.KienReviewsBFS.test_shortest_path_on_three_maps) ... ok
+test_cli_and_independent_calculation (test_cross_checks.NamReviewsComparison.test_cli_and_independent_calculation) ... ok
+test_cli_rejects_repeated_probability (test_cross_checks.NamReviewsComparison.test_cli_rejects_repeated_probability) ... ok
+test_metrics_when_no_episode_succeeds (test_cross_checks.NamReviewsComparison.test_metrics_when_no_episode_succeeds) ... ok
 test_arbitrary_agent_supported_without_algorithm_argument (test_environment.EnvironmentTests.test_arbitrary_agent_supported_without_algorithm_argument) ... ok
 test_invalid_action_fails (test_environment.EnvironmentTests.test_invalid_action_fails) ... ok
 test_maps (test_environment.EnvironmentTests.test_maps) ... ok
@@ -13,6 +23,6 @@ test_replay (test_planning.PlanningTests.test_replay) ... ok
 test_terminal_reward_is_paid_once (test_planning.PlanningTests.test_terminal_reward_is_paid_once) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.057s
+Ran 23 tests in 0.528s
 
 OK

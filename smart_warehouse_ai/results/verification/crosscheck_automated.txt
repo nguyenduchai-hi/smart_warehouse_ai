@@ -1,0 +1,15 @@
+test_bellman_matches_engine (test_cross_checks.HaiReviewsValueIteration.test_bellman_matches_engine) ... ok
+test_delivery_reward_once (test_cross_checks.HaiReviewsValueIteration.test_delivery_reward_once) ... ok
+test_new_map_and_seed (test_cross_checks.HaiReviewsValueIteration.test_new_map_and_seed) ... ok
+test_no_path_returns_valid_action (test_cross_checks.KienReviewsBFS.test_no_path_returns_valid_action) ... ok
+test_replan_and_change_target (test_cross_checks.KienReviewsBFS.test_replan_and_change_target) ... ok
+test_replay_after_slip (test_cross_checks.KienReviewsBFS.test_replay_after_slip) ... ok
+test_shortest_path_on_three_maps (test_cross_checks.KienReviewsBFS.test_shortest_path_on_three_maps) ... ok
+test_cli_and_independent_calculation (test_cross_checks.NamReviewsComparison.test_cli_and_independent_calculation) ... ok
+test_cli_rejects_repeated_probability (test_cross_checks.NamReviewsComparison.test_cli_rejects_repeated_probability) ... ok
+test_metrics_when_no_episode_succeeds (test_cross_checks.NamReviewsComparison.test_metrics_when_no_episode_succeeds) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.459s
+
+OK
