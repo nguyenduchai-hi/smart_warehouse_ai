@@ -74,8 +74,8 @@ def main():
         print(f'  {m}: {len(f)} thất bại, bumps TB = {mean(r["bumps"] for r in f):.1f}')
 
     out = ROOT / 'results'
-    out.mkdir(exist_ok=True)
-        path = out / f'failure_analysis_{Path(args.agent).stem}_slip{args.slip}.csv'
+    out.mkdir(exist_ok=True) 
+    path = out / f'failure_analysis_{Path(args.agent).stem}_slip{args.slip}.csv'
     with open(path, 'w', newline='', encoding='utf8') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
         w.writeheader()

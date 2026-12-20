@@ -1,0 +1,34 @@
+{
+  "reviewer": "Nguyễn Đức Hải",
+  "role": "hai",
+  "scope": "HaiReviewsValueIteration",
+  "timestamp": "2026-12-20T16:19:53.039602+00:00",
+  "python_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "command": [
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_cross_checks.py",
+    "-v",
+    "-k",
+    "HaiReviewsValueIteration"
+  ],
+  "result": "PASS",
+  "self_attested": true,
+  "observations": "Chạy 3 bài kiểm thử crosscheck (đạt). Chạy evaluate.py với agent.py: slip 0 cho 14 bước, 100% thành công, trùng BFS; slip 0,7 (50 seed) đạt 94,7% thành công. Chạy sweep.py so sánh BFS và VI ở 6 mức slip, và analyze_failures.py ở slip 0,7: VI va tường ít hơn BFS (20,95 so với 28,08 lần ở episode thành công), thất bại 8/150 so với 34/150.",
+  "source_sha256": {
+    "agent.py": "d2b89001a687928641079160e91a69cf905c2f920a9cc4c641f0f5e20aa94a68",
+    "agent_baseline.py": "cfd704ecf89683e94871fd808ea947e8f111c11e4de6e73a16b45aa138afa81e",
+    "compare_algorithms.py": "b2658499d4c1a23b276a26571661b8ba5e033ec4875097c1ef5f65738dd59c79",
+    "tests/test_cross_checks.py": "48919ad184636eb605ec2ecbcfc5dd51c761df0779df5dbb7995e35fb26f2227",
+    "tests/test_planning.py": "3e61c3dc472792fd3241e589f39cdcbea76347948e62748582a4b5f62686aea7",
+    "core/environment.py": "f8b82cd529d23b272baff21e3eef667dc608171180f0de47f364e10e2bfa71f8",
+    "core/runner.py": "03e9926616b163c0e07c7c692367c8ebea5c6991b8d6c035a99177ef13b64ab2",
+    "crosscheck.py": "4afd8d18d5b941c5f817f525fea4e199678024a4e31996920500a654a87920bf"
+  },
+  "test_output": "test_bellman_matches_engine (test_cross_checks.HaiReviewsValueIteration.test_bellman_matches_engine) ... ok\ntest_delivery_reward_once (test_cross_checks.HaiReviewsValueIteration.test_delivery_reward_once) ... ok\ntest_new_map_and_seed (test_cross_checks.HaiReviewsValueIteration.test_new_map_and_seed) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.307s\n\nOK\n"
+}
