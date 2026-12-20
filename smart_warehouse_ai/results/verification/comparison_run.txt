@@ -1,0 +1,14 @@
+BFS              p=0.0 success=30/30 reward=12.550 steps=14.00 successful_steps=14
+Value Iteration  p=0.0 success=30/30 reward=12.550 steps=14.00 successful_steps=14
+BFS              p=0.2 success=30/30 reward=11.163 steps=18.37 successful_steps=18.37
+Value Iteration  p=0.2 success=30/30 reward=11.317 steps=18.33 successful_steps=18.33
+BFS              p=0.4 success=30/30 reward=7.837 steps=28.63 successful_steps=28.63
+Value Iteration  p=0.4 success=30/30 reward=7.950 steps=29.17 successful_steps=29.17
+BFS              p=0.6 success=28/30 reward=-2.610 steps=55.90 successful_steps=52.75
+Value Iteration  p=0.6 success=29/30 reward=-0.987 steps=55.10 successful_steps=53.55
+BFS              p=0.7 success=19/30 reward=-15.567 steps=76.20 successful_steps=62.42
+Value Iteration  p=0.7 success=28/30 reward=-3.707 steps=61.03 successful_steps=58.25
+BFS              p=0.8 success=5/30 reward=-34.738 steps=97.13 successful_steps=82.8
+Value Iteration  p=0.8 success=26/30 reward=-4.582 steps=67.47 successful_steps=62.46
+Unique episodes: 360; paired map/seed cases: 180
+Saved: results/comparison

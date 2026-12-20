@@ -1,0 +1,8 @@
+30 episodes | success=100.0% | mean_reward=11.163 | mean_steps=18.37 | mean_steps_successful=18.37
+Saved: results/verification/agent_baseline_0.2.json
+30 episodes | success=63.3% | mean_reward=-15.567 | mean_steps=76.20 | mean_steps_successful=62.42
+Saved: results/verification/agent_baseline_0.7.json
+30 episodes | success=100.0% | mean_reward=11.317 | mean_steps=18.33 | mean_steps_successful=18.33
+Saved: results/verification/agent_0.2.json
+30 episodes | success=93.3% | mean_reward=-3.707 | mean_steps=61.03 | mean_steps_successful=58.25
+Saved: results/verification/agent_0.7.json
