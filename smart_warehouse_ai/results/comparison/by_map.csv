@@ -1,0 +1,37 @@
+algorithm,slip_probability,map,episodes,successes,success_rate,mean_reward,mean_steps,mean_steps_successful
+BFS,0.0,warehouse_a,10,10,1.0,12.5,13,13
+BFS,0.0,warehouse_b,10,10,1.0,12.6,15,15
+BFS,0.0,warehouse_c,10,10,1.0,12.55,14,14
+Value Iteration,0.0,warehouse_a,10,10,1.0,12.5,13,13
+Value Iteration,0.0,warehouse_b,10,10,1.0,12.6,15,15
+Value Iteration,0.0,warehouse_c,10,10,1.0,12.55,14,14
+BFS,0.2,warehouse_a,10,10,1.0,11.5,17,17
+BFS,0.2,warehouse_b,10,10,1.0,10.96,20.4,20.4
+BFS,0.2,warehouse_c,10,10,1.0,11.03,17.7,17.7
+Value Iteration,0.2,warehouse_a,10,10,1.0,11.68,17.2,17.2
+Value Iteration,0.2,warehouse_b,10,10,1.0,11.02,20.3,20.3
+Value Iteration,0.2,warehouse_c,10,10,1.0,11.25,17.5,17.5
+BFS,0.4,warehouse_a,10,10,1.0,8.68,27.2,27.2
+BFS,0.4,warehouse_b,10,10,1.0,6.84,30.6,30.6
+BFS,0.4,warehouse_c,10,10,1.0,7.99,28.1,28.1
+Value Iteration,0.4,warehouse_a,10,10,1.0,9.08,27.2,27.2
+Value Iteration,0.4,warehouse_b,10,10,1.0,7.12,31.8,31.8
+Value Iteration,0.4,warehouse_c,10,10,1.0,7.65,28.5,28.5
+BFS,0.6,warehouse_a,10,9,0.9,-1.59,54.7,49.67
+BFS,0.6,warehouse_b,10,9,0.9,-3.49,57,52.22
+BFS,0.6,warehouse_c,10,10,1.0,-2.75,56,56
+Value Iteration,0.6,warehouse_a,10,10,1.0,-0.24,55.4,55.4
+Value Iteration,0.6,warehouse_b,10,9,0.9,-2.45,56.2,51.33
+Value Iteration,0.6,warehouse_c,10,10,1.0,-0.27,53.7,53.7
+BFS,0.7,warehouse_a,10,6,0.6,-15.265,72.7,54.5
+BFS,0.7,warehouse_b,10,6,0.6,-15.55,75,58.33
+BFS,0.7,warehouse_c,10,7,0.7,-15.885,80.9,72.71
+Value Iteration,0.7,warehouse_a,10,10,1.0,-0.76,58.1,58.1
+Value Iteration,0.7,warehouse_b,10,10,1.0,-3.2,58,58
+Value Iteration,0.7,warehouse_c,10,8,0.8,-7.16,67,58.75
+BFS,0.8,warehouse_a,10,1,0.1,-35.12,99.9,99
+BFS,0.8,warehouse_b,10,2,0.2,-35.17,94.8,74
+BFS,0.8,warehouse_c,10,2,0.2,-33.925,96.7,83.5
+Value Iteration,0.8,warehouse_a,10,9,0.9,-3.745,64.7,60.78
+Value Iteration,0.8,warehouse_b,10,8,0.8,-4.665,66.6,58.25
+Value Iteration,0.8,warehouse_c,10,9,0.9,-5.335,71.1,67.89

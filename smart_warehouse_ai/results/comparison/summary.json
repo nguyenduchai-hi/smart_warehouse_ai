@@ -1,0 +1,5232 @@
+{
+  "maps": [
+    "warehouse_a",
+    "warehouse_b",
+    "warehouse_c"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "slips": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.7,
+    0.8
+  ],
+  "max_steps": 100,
+  "summaries": [
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "episodes": 30,
+      "successes": 30,
+      "success_rate": 1.0,
+      "mean_reward": 12.55,
+      "mean_steps": 14,
+      "mean_steps_successful": 14
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "episodes": 30,
+      "successes": 30,
+      "success_rate": 1.0,
+      "mean_reward": 12.55,
+      "mean_steps": 14,
+      "mean_steps_successful": 14
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "episodes": 30,
+      "successes": 30,
+      "success_rate": 1.0,
+      "mean_reward": 11.163,
+      "mean_steps": 18.37,
+      "mean_steps_successful": 18.37
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "episodes": 30,
+      "successes": 30,
+      "success_rate": 1.0,
+      "mean_reward": 11.317,
+      "mean_steps": 18.33,
+      "mean_steps_successful": 18.33
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "episodes": 30,
+      "successes": 30,
+      "success_rate": 1.0,
+      "mean_reward": 7.837,
+      "mean_steps": 28.63,
+      "mean_steps_successful": 28.63
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "episodes": 30,
+      "successes": 30,
+      "success_rate": 1.0,
+      "mean_reward": 7.95,
+      "mean_steps": 29.17,
+      "mean_steps_successful": 29.17
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "episodes": 30,
+      "successes": 28,
+      "success_rate": 0.9333,
+      "mean_reward": -2.61,
+      "mean_steps": 55.9,
+      "mean_steps_successful": 52.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "episodes": 30,
+      "successes": 29,
+      "success_rate": 0.9667,
+      "mean_reward": -0.987,
+      "mean_steps": 55.1,
+      "mean_steps_successful": 53.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "episodes": 30,
+      "successes": 19,
+      "success_rate": 0.6333,
+      "mean_reward": -15.567,
+      "mean_steps": 76.2,
+      "mean_steps_successful": 62.42
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "episodes": 30,
+      "successes": 28,
+      "success_rate": 0.9333,
+      "mean_reward": -3.707,
+      "mean_steps": 61.03,
+      "mean_steps_successful": 58.25
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "episodes": 30,
+      "successes": 5,
+      "success_rate": 0.1667,
+      "mean_reward": -34.738,
+      "mean_steps": 97.13,
+      "mean_steps_successful": 82.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "episodes": 30,
+      "successes": 26,
+      "success_rate": 0.8667,
+      "mean_reward": -4.582,
+      "mean_steps": 67.47,
+      "mean_steps_successful": 62.46
+    }
+  ],
+  "by_map": [
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 12.5,
+      "mean_steps": 13,
+      "mean_steps_successful": 13
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 12.6,
+      "mean_steps": 15,
+      "mean_steps_successful": 15
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 12.55,
+      "mean_steps": 14,
+      "mean_steps_successful": 14
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 12.5,
+      "mean_steps": 13,
+      "mean_steps_successful": 13
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 12.6,
+      "mean_steps": 15,
+      "mean_steps_successful": 15
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 12.55,
+      "mean_steps": 14,
+      "mean_steps_successful": 14
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 11.5,
+      "mean_steps": 17,
+      "mean_steps_successful": 17
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 10.96,
+      "mean_steps": 20.4,
+      "mean_steps_successful": 20.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 11.03,
+      "mean_steps": 17.7,
+      "mean_steps_successful": 17.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 11.68,
+      "mean_steps": 17.2,
+      "mean_steps_successful": 17.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 11.02,
+      "mean_steps": 20.3,
+      "mean_steps_successful": 20.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 11.25,
+      "mean_steps": 17.5,
+      "mean_steps_successful": 17.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 8.68,
+      "mean_steps": 27.2,
+      "mean_steps_successful": 27.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 6.84,
+      "mean_steps": 30.6,
+      "mean_steps_successful": 30.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 7.99,
+      "mean_steps": 28.1,
+      "mean_steps_successful": 28.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 9.08,
+      "mean_steps": 27.2,
+      "mean_steps_successful": 27.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 7.12,
+      "mean_steps": 31.8,
+      "mean_steps_successful": 31.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": 7.65,
+      "mean_steps": 28.5,
+      "mean_steps_successful": 28.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "mean_reward": -1.59,
+      "mean_steps": 54.7,
+      "mean_steps_successful": 49.67
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "mean_reward": -3.49,
+      "mean_steps": 57,
+      "mean_steps_successful": 52.22
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": -2.75,
+      "mean_steps": 56,
+      "mean_steps_successful": 56
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": -0.24,
+      "mean_steps": 55.4,
+      "mean_steps_successful": 55.4
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "mean_reward": -2.45,
+      "mean_steps": 56.2,
+      "mean_steps_successful": 51.33
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": -0.27,
+      "mean_steps": 53.7,
+      "mean_steps_successful": 53.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 6,
+      "success_rate": 0.6,
+      "mean_reward": -15.265,
+      "mean_steps": 72.7,
+      "mean_steps_successful": 54.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 6,
+      "success_rate": 0.6,
+      "mean_reward": -15.55,
+      "mean_steps": 75,
+      "mean_steps_successful": 58.33
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 7,
+      "success_rate": 0.7,
+      "mean_reward": -15.885,
+      "mean_steps": 80.9,
+      "mean_steps_successful": 72.71
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": -0.76,
+      "mean_steps": 58.1,
+      "mean_steps_successful": 58.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 10,
+      "success_rate": 1.0,
+      "mean_reward": -3.2,
+      "mean_steps": 58,
+      "mean_steps_successful": 58
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 8,
+      "success_rate": 0.8,
+      "mean_reward": -7.16,
+      "mean_steps": 67,
+      "mean_steps_successful": 58.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 1,
+      "success_rate": 0.1,
+      "mean_reward": -35.12,
+      "mean_steps": 99.9,
+      "mean_steps_successful": 99
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 2,
+      "success_rate": 0.2,
+      "mean_reward": -35.17,
+      "mean_steps": 94.8,
+      "mean_steps_successful": 74
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 2,
+      "success_rate": 0.2,
+      "mean_reward": -33.925,
+      "mean_steps": 96.7,
+      "mean_steps_successful": 83.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "mean_reward": -3.745,
+      "mean_steps": 64.7,
+      "mean_steps_successful": 60.78
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "episodes": 10,
+      "successes": 8,
+      "success_rate": 0.8,
+      "mean_reward": -4.665,
+      "mean_steps": 66.6,
+      "mean_steps_successful": 58.25
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "episodes": 10,
+      "successes": 9,
+      "success_rate": 0.9,
+      "mean_reward": -5.335,
+      "mean_steps": 71.1,
+      "mean_steps_successful": 67.89
+    }
+  ],
+  "episodes": [
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 14,
+      "total_reward": 12.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 19,
+      "total_reward": 9.9
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.9
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 22,
+      "total_reward": 11.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 20,
+      "total_reward": 10.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 21,
+      "total_reward": 11.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 23,
+      "total_reward": 11.8
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 23,
+      "total_reward": 9.8
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 23,
+      "total_reward": 10.8
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.8
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 12.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 21,
+      "total_reward": 11.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.8
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 15,
+      "total_reward": 11.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 17,
+      "total_reward": 11.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 21,
+      "total_reward": 10.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 20,
+      "total_reward": 10.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 15,
+      "total_reward": 11.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 17,
+      "total_reward": 10.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 20,
+      "total_reward": 11.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 20,
+      "total_reward": 11.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 15,
+      "total_reward": 12.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 22,
+      "total_reward": 11.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 13,
+      "total_reward": 12.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 20,
+      "total_reward": 10.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 21,
+      "total_reward": 11.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 21,
+      "total_reward": 12.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 22,
+      "total_reward": 9.4
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 24,
+      "total_reward": 11.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 17,
+      "total_reward": 12.4
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 21,
+      "total_reward": 11.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 15,
+      "total_reward": 11.95
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 17,
+      "total_reward": 11.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 23,
+      "total_reward": 10.15
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 12.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.15
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 45,
+      "total_reward": 7.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 22,
+      "total_reward": 9.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 28,
+      "total_reward": 7.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 30,
+      "total_reward": 6.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 40,
+      "total_reward": 7.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 19,
+      "total_reward": 9.9
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 38,
+      "total_reward": 5.8
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 26,
+      "total_reward": 8.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 27,
+      "total_reward": 6.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 40,
+      "total_reward": 5.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 26,
+      "total_reward": 6.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 44,
+      "total_reward": 3.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 40,
+      "total_reward": 4.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 21,
+      "total_reward": 10.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 27,
+      "total_reward": 8.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 28,
+      "total_reward": 7.15
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 38,
+      "total_reward": 6.15
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 29,
+      "total_reward": 5.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 40,
+      "total_reward": 6.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 27,
+      "total_reward": 9.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 23,
+      "total_reward": 9.15
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 45,
+      "total_reward": 7.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 22,
+      "total_reward": 9.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 28,
+      "total_reward": 10.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 24,
+      "total_reward": 8.9
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 26,
+      "total_reward": 7.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 46,
+      "total_reward": 5.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 16,
+      "total_reward": 11.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 19,
+      "total_reward": 9.9
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 25,
+      "total_reward": 10.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 38,
+      "total_reward": 5.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 27,
+      "total_reward": 6.4
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 40,
+      "total_reward": 6.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 26,
+      "total_reward": 6.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 44,
+      "total_reward": 3.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 50,
+      "total_reward": 4.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 23,
+      "total_reward": 9.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 25,
+      "total_reward": 9.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 33,
+      "total_reward": 5.15
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 26,
+      "total_reward": 7.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 27,
+      "total_reward": 6.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 39,
+      "total_reward": 5.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 21,
+      "total_reward": 9.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 27,
+      "total_reward": 5.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 49,
+      "total_reward": 4.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 22,
+      "total_reward": 10.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 22,
+      "total_reward": 10.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 19,
+      "total_reward": 10.55
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -31.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 44,
+      "total_reward": 4.9
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 55,
+      "total_reward": -1.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 66,
+      "total_reward": -2.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 46,
+      "total_reward": 0.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 46,
+      "total_reward": -0.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 76,
+      "total_reward": -4.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 25,
+      "total_reward": 9.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 56,
+      "total_reward": 2.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 33,
+      "total_reward": 6.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -32.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 40,
+      "total_reward": 0.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 91,
+      "total_reward": -8.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 80,
+      "total_reward": -9.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 48,
+      "total_reward": -0.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 44,
+      "total_reward": 2.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 71,
+      "total_reward": -6.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 26,
+      "total_reward": 9.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 29,
+      "total_reward": 6.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 41,
+      "total_reward": 3.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 98,
+      "total_reward": -20.85
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 43,
+      "total_reward": 2.15
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 55,
+      "total_reward": -3.05
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 73,
+      "total_reward": -12.85
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 26,
+      "total_reward": 8.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 52,
+      "total_reward": -1.25
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 69,
+      "total_reward": -5.45
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 50,
+      "total_reward": 2.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 56,
+      "total_reward": -0.65
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 38,
+      "total_reward": 3.15
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 98,
+      "total_reward": -16.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 70,
+      "total_reward": -3.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 46,
+      "total_reward": 0.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 66,
+      "total_reward": -2.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 49,
+      "total_reward": 2.9
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 43,
+      "total_reward": 0.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 46,
+      "total_reward": 0.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 32,
+      "total_reward": 9.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 44,
+      "total_reward": 1.9
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 60,
+      "total_reward": 4.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -30.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 51,
+      "total_reward": -2.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 91,
+      "total_reward": -10.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 80,
+      "total_reward": -7.4
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 30,
+      "total_reward": 6.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 45,
+      "total_reward": 1.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 59,
+      "total_reward": 1.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 34,
+      "total_reward": 6.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 39,
+      "total_reward": 4.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 33,
+      "total_reward": 5.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 98,
+      "total_reward": -16.85
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 36,
+      "total_reward": 5.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 31,
+      "total_reward": 3.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 76,
+      "total_reward": -2.65
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 54,
+      "total_reward": 0.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 51,
+      "total_reward": -0.65
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 55,
+      "total_reward": -3.05
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 25,
+      "total_reward": 9.95
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 49,
+      "total_reward": 0.55
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 62,
+      "total_reward": 0.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -43.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 58,
+      "total_reward": 0.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": false,
+      "steps": 100,
+      "total_reward": -35.65
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": false,
+      "steps": 100,
+      "total_reward": -33.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 48,
+      "total_reward": -0.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 58,
+      "total_reward": -4.5
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": false,
+      "steps": 100,
+      "total_reward": -34.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 55,
+      "total_reward": -0.7
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 59,
+      "total_reward": -0.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 49,
+      "total_reward": -0.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -43.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -26.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": false,
+      "steps": 100,
+      "total_reward": -36.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": false,
+      "steps": 100,
+      "total_reward": -30.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 56,
+      "total_reward": -3.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 46,
+      "total_reward": 0.0
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 97,
+      "total_reward": -15.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 35,
+      "total_reward": 3.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 63,
+      "total_reward": -2.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 53,
+      "total_reward": -2.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -40.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 73,
+      "total_reward": -10.85
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": false,
+      "steps": 100,
+      "total_reward": -27.9
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 69,
+      "total_reward": -13.45
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 89,
+      "total_reward": -9.45
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 63,
+      "total_reward": -5.85
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": false,
+      "steps": 100,
+      "total_reward": -29.6
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 76,
+      "total_reward": -11.65
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 93,
+      "total_reward": -8.85
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 46,
+      "total_reward": -0.65
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 47,
+      "total_reward": 2.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 91,
+      "total_reward": -10.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 66,
+      "total_reward": -7.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 38,
+      "total_reward": 4.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 89,
+      "total_reward": -11.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 42,
+      "total_reward": 4.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 31,
+      "total_reward": 5.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 55,
+      "total_reward": 0.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 47,
+      "total_reward": 6.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 75,
+      "total_reward": -1.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 41,
+      "total_reward": 2.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 57,
+      "total_reward": -3.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 46,
+      "total_reward": 3.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 56,
+      "total_reward": -3.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": true,
+      "steps": 89,
+      "total_reward": -18.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 63,
+      "total_reward": -5.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 25,
+      "total_reward": 8.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 76,
+      "total_reward": -8.0
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 55,
+      "total_reward": 1.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 72,
+      "total_reward": -8.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 57,
+      "total_reward": -5.25
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 100,
+      "total_reward": -11.05
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 36,
+      "total_reward": 1.35
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 39,
+      "total_reward": -2.45
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 56,
+      "total_reward": -1.65
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 68,
+      "total_reward": -3.85
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 64,
+      "total_reward": -1.45
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 50,
+      "total_reward": -1.05
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": false,
+      "steps": 100,
+      "total_reward": -26.9
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -50.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -29.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": false,
+      "steps": 100,
+      "total_reward": -46.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": false,
+      "steps": 100,
+      "total_reward": -41.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": false,
+      "steps": 100,
+      "total_reward": -36.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": false,
+      "steps": 100,
+      "total_reward": -22.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": false,
+      "steps": 100,
+      "total_reward": -43.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": false,
+      "steps": 100,
+      "total_reward": -31.75
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": false,
+      "steps": 100,
+      "total_reward": -34.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": true,
+      "steps": 99,
+      "total_reward": -15.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -50.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -45.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": false,
+      "steps": 100,
+      "total_reward": -47.1
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": false,
+      "steps": 100,
+      "total_reward": -40.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": false,
+      "steps": 100,
+      "total_reward": -33.05
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": false,
+      "steps": 100,
+      "total_reward": -32.05
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": false,
+      "steps": 100,
+      "total_reward": -44.45
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 83,
+      "total_reward": -14.2
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": false,
+      "steps": 100,
+      "total_reward": -35.65
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": true,
+      "steps": 65,
+      "total_reward": -9.4
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": false,
+      "steps": 100,
+      "total_reward": -50.35
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -32.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": false,
+      "steps": 100,
+      "total_reward": -41.25
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": false,
+      "steps": 100,
+      "total_reward": -39.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": false,
+      "steps": 100,
+      "total_reward": -35.9
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 85,
+      "total_reward": -19.05
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": false,
+      "steps": 100,
+      "total_reward": -38.95
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": false,
+      "steps": 100,
+      "total_reward": -32.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": false,
+      "steps": 100,
+      "total_reward": -37.3
+    },
+    {
+      "algorithm": "BFS",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": true,
+      "steps": 82,
+      "total_reward": -11.25
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success": true,
+      "steps": 47,
+      "total_reward": 1.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success": true,
+      "steps": 48,
+      "total_reward": 2.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success": true,
+      "steps": 94,
+      "total_reward": -12.1
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success": true,
+      "steps": 40,
+      "total_reward": 5.3
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success": true,
+      "steps": 82,
+      "total_reward": -8.9
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success": true,
+      "steps": 68,
+      "total_reward": -4.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success": true,
+      "steps": 54,
+      "total_reward": 1.9
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success": true,
+      "steps": 58,
+      "total_reward": -2.5
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success": true,
+      "steps": 56,
+      "total_reward": 2.7
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success": false,
+      "steps": 100,
+      "total_reward": -22.95
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success": true,
+      "steps": 65,
+      "total_reward": 1.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success": true,
+      "steps": 50,
+      "total_reward": 0.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success": true,
+      "steps": 40,
+      "total_reward": 3.6
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success": true,
+      "steps": 37,
+      "total_reward": 5.4
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success": false,
+      "steps": 100,
+      "total_reward": -25.45
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success": true,
+      "steps": 78,
+      "total_reward": -7.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success": true,
+      "steps": 44,
+      "total_reward": 6.2
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success": true,
+      "steps": 89,
+      "total_reward": -9.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success": true,
+      "steps": 63,
+      "total_reward": 0.8
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success": false,
+      "steps": 100,
+      "total_reward": -22.4
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success": true,
+      "steps": 30,
+      "total_reward": 5.95
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success": true,
+      "steps": 94,
+      "total_reward": -14.45
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success": true,
+      "steps": 72,
+      "total_reward": 0.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success": true,
+      "steps": 97,
+      "total_reward": -11.25
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success": true,
+      "steps": 78,
+      "total_reward": -3.85
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success": true,
+      "steps": 79,
+      "total_reward": -7.45
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success": true,
+      "steps": 42,
+      "total_reward": 4.75
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success": true,
+      "steps": 59,
+      "total_reward": -4.45
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success": true,
+      "steps": 60,
+      "total_reward": 0.95
+    },
+    {
+      "algorithm": "Value Iteration",
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success": false,
+      "steps": 100,
+      "total_reward": -24.3
+    }
+  ],
+  "paired_differences": [
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.0,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.4,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.4,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.2,
+      "steps_delta_VI_minus_BFS": -2
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.4,
+      "steps_delta_VI_minus_BFS": -1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.4,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.4,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.6,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.2,
+      "steps_delta_VI_minus_BFS": -2
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.2,
+      "steps_delta_VI_minus_BFS": -2
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.8,
+      "steps_delta_VI_minus_BFS": -3
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.8,
+      "steps_delta_VI_minus_BFS": 2
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.4,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.4,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.2,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 3.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.6,
+      "steps_delta_VI_minus_BFS": -1
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.4,
+      "steps_delta_VI_minus_BFS": -4
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -1.6,
+      "steps_delta_VI_minus_BFS": 6
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.6,
+      "steps_delta_VI_minus_BFS": -1
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 10
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.2,
+      "steps_delta_VI_minus_BFS": 2
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -3.6,
+      "steps_delta_VI_minus_BFS": 6
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -1.2,
+      "steps_delta_VI_minus_BFS": 2
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.4,
+      "steps_delta_VI_minus_BFS": -1
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.6,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 3.8,
+      "steps_delta_VI_minus_BFS": -8
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.8,
+      "steps_delta_VI_minus_BFS": -2
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -2.4,
+      "steps_delta_VI_minus_BFS": 9
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.6,
+      "steps_delta_VI_minus_BFS": 6
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.0,
+      "steps_delta_VI_minus_BFS": -5
+    },
+    {
+      "slip_probability": 0.4,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.4,
+      "steps_delta_VI_minus_BFS": -4
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 14.9,
+      "steps_delta_VI_minus_BFS": -2
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -8.6,
+      "steps_delta_VI_minus_BFS": 26
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 2.4,
+      "steps_delta_VI_minus_BFS": -9
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 2.2,
+      "steps_delta_VI_minus_BFS": 3
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.8,
+      "steps_delta_VI_minus_BFS": -3
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 5.0,
+      "steps_delta_VI_minus_BFS": -30
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.2,
+      "steps_delta_VI_minus_BFS": 7
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.8,
+      "steps_delta_VI_minus_BFS": -12
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -2.2,
+      "steps_delta_VI_minus_BFS": 27
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.6,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -2.6,
+      "steps_delta_VI_minus_BFS": 11
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -2.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 2.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 6.8,
+      "steps_delta_VI_minus_BFS": -18
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.6,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 7.2,
+      "steps_delta_VI_minus_BFS": -12
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -2.8,
+      "steps_delta_VI_minus_BFS": 8
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -2.0,
+      "steps_delta_VI_minus_BFS": 10
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 2.8,
+      "steps_delta_VI_minus_BFS": -8
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 4.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 3.2,
+      "steps_delta_VI_minus_BFS": -7
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 6.4,
+      "steps_delta_VI_minus_BFS": -24
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 10.2,
+      "steps_delta_VI_minus_BFS": 3
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -7.8,
+      "steps_delta_VI_minus_BFS": 28
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 0.6,
+      "steps_delta_VI_minus_BFS": -1
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 2.4,
+      "steps_delta_VI_minus_BFS": -14
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 7.0,
+      "steps_delta_VI_minus_BFS": -25
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.2,
+      "steps_delta_VI_minus_BFS": -7
+    },
+    {
+      "slip_probability": 0.6,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -2.4,
+      "steps_delta_VI_minus_BFS": 24
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 45.85,
+      "steps_delta_VI_minus_BFS": -53
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -10.8,
+      "steps_delta_VI_minus_BFS": 33
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 28.35,
+      "steps_delta_VI_minus_BFS": -34
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 38.25,
+      "steps_delta_VI_minus_BFS": -62
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -10.6,
+      "steps_delta_VI_minus_BFS": 41
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 8.6,
+      "steps_delta_VI_minus_BFS": -16
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 39.8,
+      "steps_delta_VI_minus_BFS": -69
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 1.0,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 6.2,
+      "steps_delta_VI_minus_BFS": -12
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -1.6,
+      "steps_delta_VI_minus_BFS": 26
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 45.75,
+      "steps_delta_VI_minus_BFS": -59
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 22.4,
+      "steps_delta_VI_minus_BFS": -43
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 39.35,
+      "steps_delta_VI_minus_BFS": -54
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 27.0,
+      "steps_delta_VI_minus_BFS": -44
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -15.8,
+      "steps_delta_VI_minus_BFS": 33
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -5.2,
+      "steps_delta_VI_minus_BFS": 17
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 24.2,
+      "steps_delta_VI_minus_BFS": -72
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -11.6,
+      "steps_delta_VI_minus_BFS": 41
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 3.8,
+      "steps_delta_VI_minus_BFS": -8
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -6.4,
+      "steps_delta_VI_minus_BFS": 19
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 35.35,
+      "steps_delta_VI_minus_BFS": -43
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": -0.2,
+      "steps_delta_VI_minus_BFS": 27
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 29.25,
+      "steps_delta_VI_minus_BFS": -64
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 11.0,
+      "steps_delta_VI_minus_BFS": -30
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 7.8,
+      "steps_delta_VI_minus_BFS": -33
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 2.0,
+      "steps_delta_VI_minus_BFS": 5
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 28.15,
+      "steps_delta_VI_minus_BFS": -36
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 10.6,
+      "steps_delta_VI_minus_BFS": -26
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": -1,
+      "reward_delta_VI_minus_BFS": -10.45,
+      "steps_delta_VI_minus_BFS": 7
+    },
+    {
+      "slip_probability": 0.7,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": -1,
+      "reward_delta_VI_minus_BFS": -26.25,
+      "steps_delta_VI_minus_BFS": 54
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 51.45,
+      "steps_delta_VI_minus_BFS": -53
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 31.9,
+      "steps_delta_VI_minus_BFS": -52
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 34.25,
+      "steps_delta_VI_minus_BFS": -6
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 46.7,
+      "steps_delta_VI_minus_BFS": -60
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 27.5,
+      "steps_delta_VI_minus_BFS": -18
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 18.45,
+      "steps_delta_VI_minus_BFS": -32
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 45.3,
+      "steps_delta_VI_minus_BFS": -46
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 29.25,
+      "steps_delta_VI_minus_BFS": -42
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 36.8,
+      "steps_delta_VI_minus_BFS": -44
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_a",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": -1,
+      "reward_delta_VI_minus_BFS": -7.85,
+      "steps_delta_VI_minus_BFS": 1
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 52.0,
+      "steps_delta_VI_minus_BFS": -35
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 45.7,
+      "steps_delta_VI_minus_BFS": -50
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 50.7,
+      "steps_delta_VI_minus_BFS": -60
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 45.7,
+      "steps_delta_VI_minus_BFS": -63
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 7.6,
+      "steps_delta_VI_minus_BFS": 0
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 24.85,
+      "steps_delta_VI_minus_BFS": -22
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 50.65,
+      "steps_delta_VI_minus_BFS": -56
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 4.4,
+      "steps_delta_VI_minus_BFS": 6
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 36.45,
+      "steps_delta_VI_minus_BFS": -37
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_b",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": -1,
+      "reward_delta_VI_minus_BFS": -13.0,
+      "steps_delta_VI_minus_BFS": 35
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 0,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 56.3,
+      "steps_delta_VI_minus_BFS": -70
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 1,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 18.5,
+      "steps_delta_VI_minus_BFS": -6
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 2,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 42.0,
+      "steps_delta_VI_minus_BFS": -28
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 3,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 28.7,
+      "steps_delta_VI_minus_BFS": -3
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 4,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 32.05,
+      "steps_delta_VI_minus_BFS": -22
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 5,
+      "success_delta_VI_minus_BFS": 0,
+      "reward_delta_VI_minus_BFS": 11.6,
+      "steps_delta_VI_minus_BFS": -6
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 6,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 43.7,
+      "steps_delta_VI_minus_BFS": -58
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 7,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 27.85,
+      "steps_delta_VI_minus_BFS": -41
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 8,
+      "success_delta_VI_minus_BFS": 1,
+      "reward_delta_VI_minus_BFS": 38.25,
+      "steps_delta_VI_minus_BFS": -40
+    },
+    {
+      "slip_probability": 0.8,
+      "map": "warehouse_c",
+      "seed": 9,
+      "success_delta_VI_minus_BFS": -1,
+      "reward_delta_VI_minus_BFS": -13.05,
+      "steps_delta_VI_minus_BFS": 18
+    }
+  ]
+}
