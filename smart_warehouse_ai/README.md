@@ -1,104 +1,51 @@
-# Smart Warehouse AI Challenge — Bộ mã nguồn dành cho sinh viên
+# Smart Warehouse AI Challenge — Nhóm 21 (INT3401 7)
 
-**Học phần:** Trí tuệ nhân tạo (AI)  
-**Thời gian:** 10–14 ngày  
-**Quy mô nhóm:** 2–3 sinh viên  
-**Ngôn ngữ:** Python >= 3.9, không yêu cầu thư viện ngoài
+Nguyễn Đức Hải — Lê Mậu Nam — Hoàng Trung Kiên
 
-## Mục tiêu
+Agent cuối cùng: Value Iteration hữu hạn. Baseline: BFS lập lại kế hoạch mỗi bước.
+Python 3.9+; các script bên dưới chỉ dùng thư viện chuẩn. Engine và web giữ nguyên.
 
-Xây dựng **một tác tử (agent) sử dụng thuật toán tự chọn** để điều khiển robot lấy hàng tại `P` và giao tại `G` trên bản đồ GridWorld. Không bắt buộc A*, Value Iteration, Q-learning hay bất kỳ thuật toán cụ thể nào.
+## Tổ chức thư mục
 
-### Bản đồ mẫu
+- `agent.py`: agent nộp, độc lập.
+- `agent_baseline.py`: BFS.
+- `core/`, `web/`, `evaluate.py`: công cụ của giảng viên.
+- `compare_algorithms.py`: đánh giá cùng seed, xuất dữ liệu, chênh lệch cặp, biểu đồ SVG.
+- `tests/`, `crosscheck.py`: kiểm thử và minh chứng tự xác nhận.
+- `results/comparison/`: dữ liệu 360 episode.
+- `results/verification/`: log kiểm tra độc lập.
+- `results/crosschecks/`: chỉ chứa log cá nhân thật sau khi từng thành viên xác nhận.
+- `docs/archive/`: báo cáo và dữ liệu cũ (không dùng để chấm kết quả VI).
+- `slide_report.pdf`, `contributions.md`, `package_submission.py`: tài liệu và đóng gói.
 
-```text
-S..#....
-.#...#..
-...#....
-..#..P..
-.....#..
-.#...#..
-...#....
-......G.
-```
+## Chạy
 
-`S`: xuất phát; `P`: lấy hàng; `G`: giao hàng; `#`: vật cản; `.`: ô trống. Robot có bốn hành động `UP`, `RIGHT`, `DOWN`, `LEFT`. Mặc định môi trường có xác suất trượt `0.2` (đi đúng hướng 0.8, rẽ trái/phải mỗi hướng 0.1). Thời hạn một episode: 100 bước.
-
-### Giao diện bắt buộc của `agent.py`
-
-```python
-class Agent:
-    def __init__(self):
-        pass
-
-    def reset(self, obs):
-        # Được gọi đầu mỗi episode; đọc bản đồ/chuẩn bị agent
-        pass
-
-    def act(self, obs):
-        # Trả về một trong 'UP', 'RIGHT', 'DOWN', 'LEFT'
-        return 'UP'
-```
-
-Một `Agent()` mới được tạo cho mỗi episode, sau đó gọi `reset(obs)` và lặp `act(obs)`. Agent được phép lưu trạng thái nội bộ và cài hàm phụ trợ ngay trong `agent.py`. **Chỉ nộp `agent.py`**, vì vậy không đặt phụ thuộc bắt buộc vào script ngoài file này. Có thể dùng thư viện chuẩn Python.
-
-`obs` là dictionary chứa: `grid`, `position` (row, col), `carrying`, `pickup`, `goal`, `step`, `steps_remaining`, `slip_probability`, `rewards`, `actions`, `map_name`. Agent không biết trước kết quả trượt ở bước tiếp theo.
-
-## Chạy bằng dòng lệnh
-
-Tại thư mục chứa `agent.py`:
+Mở terminal trong thư mục `smart_warehouse_ai/`:
 
 ```bash
 python -m unittest discover -s tests -v
 python evaluate.py --agent agent.py --seeds 10 --slip 0.2
-python evaluate.py --agent agent.py --maps warehouse_a --seeds 5 --output results/eval.json
-```
-
-Không còn tham số `--algorithm` hoặc `--train-episodes`. Đánh giá mặc định 3 bản đồ × 10 seeds = **30 episodes**. Các chỉ số: `success_rate`, `mean_reward`, `mean_steps`, `mean_steps_successful`.
-
-## Giao diện web (chạy local)
-
-```bash
+python compare_algorithms.py --seeds 10 --slips 0 0.2 0.4 0.6 0.7 0.8
 python web/server.py
 ```
 
-Mở `http://127.0.0.1:8765`. Có thể chọn bản đồ, seed, slip, chạy một episode và xem replay; hoặc chọn tất cả bản đồ để đánh giá nhiều seed.
+Giao diện mô phỏng: http://127.0.0.1:8765 .
 
-Kiểm tra một file nộp khác do giảng viên đã tải về:
+## Hoàn thành kiểm thử chéo
+
+Chạy trên **bản code cùng phiên bản**, mỗi người tự đọc code phần được giao, tự chạy đúng lệnh và nhập tên đầy đủ, nhận xét thực tế khi được hỏi:
+
+| Thành viên | Phần xem lại | Lệnh |
+|---|---|---|
+| Nguyễn Đức Hải | Value Iteration của Nam | `python crosscheck.py hai --record` |
+| Lê Mậu Nam | Script so sánh của Kiên | `python crosscheck.py nam --record` |
+| Hoàng Trung Kiên | BFS của Hải | `python crosscheck.py kien --record` |
+
+Mỗi lệnh ghi log kiểm thử, thời điểm, nhận xét tự xác nhận và SHA-256 của các file liên quan. Chỉ người thực hiện mới tự xác nhận; `python crosscheck.py all` chỉ chạy kiểm tra tự động. Sau khi 3 người chạy xong, tập hợp `hai.json`, `nam.json`, `kien.json` vào cùng `results/crosschecks/`. Kiểm tra log và nhận xét trước khi nộp; tool không xác minh danh tính.
 
 ```bash
-python web/server.py --agent /path/to/submitted/agent.py --port 8765
+python package_submission.py --review  # ZIP để nhóm duyệt (không nộp)
+python package_submission.py           # ZIP Canvas, yêu cầu đủ 3 log hợp lệ
 ```
 
-Chạy lại máy chủ khi muốn đổi sang file khác. **Chỉ chạy mã nguồn đáng tin cậy trên máy cá nhân; server này không có sandbox bảo mật.**
-
-## Cấu trúc dự án
-
-```text
-smart_warehouse_ai/
-├── agent.py                 # PHẦN SINH VIÊN CÀI ĐẶT
-├── core/
-│   ├── environment.py       # Engine chuẩn; không chỉnh sửa
-│   └── runner.py            # Runner cho Agent() tùy ý
-├── evaluate.py              # Đánh giá tự động
-├── web/
-│   ├── server.py            # API local
-│   └── index.html           # Replay, thống kê
-├── tests/test_environment.py
-├── README.md
-└── REQUIREMENTS.md
-```
-
-## Yêu cầu nộp và cách chấm
-
-Nhóm 2–3 sinh viên nộp `AI_Warehouse_GroupXX.zip` gồm `agent.py`, `report.pdf` (tối đa 4 trang), `contributions.md`, và `results/` (nếu có). Mỗi thành viên phải có đóng góp lập trình hoặc kiểm thử/thí nghiệm và tham gia kiểm thử chéo.
-
-| Thành phần | Tỷ trọng |
-|---|---:|
-| Thuật toán (`agent.py`) | 40% |
-| Báo cáo (`report.pdf`) | 30% |
-| Vấn đáp cá nhân | 30% |
-
-Điểm thuật toán và báo cáo tính theo nhóm; vấn đáp chấm riêng từng sinh viên.
-
-> Mã nguồn khởi tạo cố tình dùng hành động placeholder `UP` và chưa giải được nhiệm vụ. Đây **không phải đáp án**; sinh viên tự cài đặt giải pháp.
+Nộp `AI_Warehouse_Group21.zip` trên Canvas sau khi duyệt nội dung. ZIP gồm agent, slide báo cáo, bảng đóng góp và dữ liệu/log. Không sửa engine, không dùng số liệu cũ có nhãn VI khi agent thực tế còn là BFS.
