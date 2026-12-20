@@ -1,0 +1,10 @@
+test_bfs_replans_and_switches_target (test_planning.PlanningTests.test_bfs_replans_and_switches_target) ... ok
+test_both_agents_without_slip (test_planning.PlanningTests.test_both_agents_without_slip) ... ok
+test_policy_against_engine (test_planning.PlanningTests.test_policy_against_engine) ... ok
+test_replay (test_planning.PlanningTests.test_replay) ... ok
+test_terminal_reward_is_paid_once (test_planning.PlanningTests.test_terminal_reward_is_paid_once) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.065s
+
+OK

@@ -1,0 +1,121 @@
+algorithm,slip_probability,map,seed,success,steps,total_reward
+BFS,0.2,warehouse_a,0,True,16,11.7
+BFS,0.2,warehouse_a,1,True,16,11.7
+BFS,0.2,warehouse_a,2,True,19,9.9
+BFS,0.2,warehouse_a,3,True,19,10.9
+BFS,0.2,warehouse_a,4,True,15,12.3
+BFS,0.2,warehouse_a,5,True,22,11.1
+BFS,0.2,warehouse_a,6,True,16,11.7
+BFS,0.2,warehouse_a,7,True,13,12.5
+BFS,0.2,warehouse_a,8,True,18,11.5
+BFS,0.2,warehouse_a,9,True,16,11.7
+BFS,0.2,warehouse_b,0,True,21,9.0
+BFS,0.2,warehouse_b,1,True,20,10.6
+BFS,0.2,warehouse_b,2,True,21,11.0
+BFS,0.2,warehouse_b,3,True,23,11.8
+BFS,0.2,warehouse_b,4,True,23,9.8
+BFS,0.2,warehouse_b,5,True,23,10.8
+BFS,0.2,warehouse_b,6,True,18,11.8
+BFS,0.2,warehouse_b,7,True,16,12.0
+BFS,0.2,warehouse_b,8,True,21,11.0
+BFS,0.2,warehouse_b,9,True,18,11.8
+BFS,0.2,warehouse_c,0,True,15,11.95
+BFS,0.2,warehouse_c,1,True,17,11.75
+BFS,0.2,warehouse_c,2,True,21,10.35
+BFS,0.2,warehouse_c,3,True,20,10.95
+BFS,0.2,warehouse_c,4,True,21,9.35
+BFS,0.2,warehouse_c,5,True,19,10.55
+BFS,0.2,warehouse_c,6,True,16,11.35
+BFS,0.2,warehouse_c,7,True,15,11.95
+BFS,0.2,warehouse_c,8,True,17,10.75
+BFS,0.2,warehouse_c,9,True,16,11.35
+Value Iteration,0.2,warehouse_a,0,True,16,11.7
+Value Iteration,0.2,warehouse_a,1,True,16,11.7
+Value Iteration,0.2,warehouse_a,2,True,20,11.3
+Value Iteration,0.2,warehouse_a,3,True,20,11.3
+Value Iteration,0.2,warehouse_a,4,True,15,12.3
+Value Iteration,0.2,warehouse_a,5,True,22,11.1
+Value Iteration,0.2,warehouse_a,6,True,16,11.7
+Value Iteration,0.2,warehouse_a,7,True,13,12.5
+Value Iteration,0.2,warehouse_a,8,True,18,11.5
+Value Iteration,0.2,warehouse_a,9,True,16,11.7
+Value Iteration,0.2,warehouse_b,0,True,21,9.0
+Value Iteration,0.2,warehouse_b,1,True,20,10.6
+Value Iteration,0.2,warehouse_b,2,True,21,11.0
+Value Iteration,0.2,warehouse_b,3,True,21,12.0
+Value Iteration,0.2,warehouse_b,4,True,22,9.4
+Value Iteration,0.2,warehouse_b,5,True,24,11.2
+Value Iteration,0.2,warehouse_b,6,True,18,11.8
+Value Iteration,0.2,warehouse_b,7,True,17,12.4
+Value Iteration,0.2,warehouse_b,8,True,21,11.0
+Value Iteration,0.2,warehouse_b,9,True,18,11.8
+Value Iteration,0.2,warehouse_c,0,True,16,11.35
+Value Iteration,0.2,warehouse_c,1,True,15,11.95
+Value Iteration,0.2,warehouse_c,2,True,19,10.55
+Value Iteration,0.2,warehouse_c,3,True,17,11.75
+Value Iteration,0.2,warehouse_c,4,True,23,10.15
+Value Iteration,0.2,warehouse_c,5,True,19,10.55
+Value Iteration,0.2,warehouse_c,6,True,16,11.35
+Value Iteration,0.2,warehouse_c,7,True,16,12.35
+Value Iteration,0.2,warehouse_c,8,True,18,11.15
+Value Iteration,0.2,warehouse_c,9,True,16,11.35
+BFS,0.7,warehouse_a,0,False,100,-43.75
+BFS,0.7,warehouse_a,1,True,58,0.5
+BFS,0.7,warehouse_a,2,False,100,-35.65
+BFS,0.7,warehouse_a,3,False,100,-33.75
+BFS,0.7,warehouse_a,4,True,48,-0.5
+BFS,0.7,warehouse_a,5,True,58,-4.5
+BFS,0.7,warehouse_a,6,False,100,-34.1
+BFS,0.7,warehouse_a,7,True,55,-0.7
+BFS,0.7,warehouse_a,8,True,59,-0.1
+BFS,0.7,warehouse_a,9,True,49,-0.1
+BFS,0.7,warehouse_b,0,False,100,-43.75
+BFS,0.7,warehouse_b,1,False,100,-26.0
+BFS,0.7,warehouse_b,2,False,100,-36.35
+BFS,0.7,warehouse_b,3,False,100,-30.0
+BFS,0.7,warehouse_b,4,True,56,-3.0
+BFS,0.7,warehouse_b,5,True,46,0.0
+BFS,0.7,warehouse_b,6,True,97,-15.6
+BFS,0.7,warehouse_b,7,True,35,3.6
+BFS,0.7,warehouse_b,8,True,63,-2.2
+BFS,0.7,warehouse_b,9,True,53,-2.2
+BFS,0.7,warehouse_c,0,False,100,-40.6
+BFS,0.7,warehouse_c,1,True,73,-10.85
+BFS,0.7,warehouse_c,2,False,100,-27.9
+BFS,0.7,warehouse_c,3,True,69,-13.45
+BFS,0.7,warehouse_c,4,True,89,-9.45
+BFS,0.7,warehouse_c,5,True,63,-5.85
+BFS,0.7,warehouse_c,6,False,100,-29.6
+BFS,0.7,warehouse_c,7,True,76,-11.65
+BFS,0.7,warehouse_c,8,True,93,-8.85
+BFS,0.7,warehouse_c,9,True,46,-0.65
+Value Iteration,0.7,warehouse_a,0,True,47,2.1
+Value Iteration,0.7,warehouse_a,1,True,91,-10.3
+Value Iteration,0.7,warehouse_a,2,True,66,-7.3
+Value Iteration,0.7,warehouse_a,3,True,38,4.5
+Value Iteration,0.7,warehouse_a,4,True,89,-11.1
+Value Iteration,0.7,warehouse_a,5,True,42,4.1
+Value Iteration,0.7,warehouse_a,6,True,31,5.7
+Value Iteration,0.7,warehouse_a,7,True,55,0.3
+Value Iteration,0.7,warehouse_a,8,True,47,6.1
+Value Iteration,0.7,warehouse_a,9,True,75,-1.7
+Value Iteration,0.7,warehouse_b,0,True,41,2.0
+Value Iteration,0.7,warehouse_b,1,True,57,-3.6
+Value Iteration,0.7,warehouse_b,2,True,46,3.0
+Value Iteration,0.7,warehouse_b,3,True,56,-3.0
+Value Iteration,0.7,warehouse_b,4,True,89,-18.8
+Value Iteration,0.7,warehouse_b,5,True,63,-5.2
+Value Iteration,0.7,warehouse_b,6,True,25,8.6
+Value Iteration,0.7,warehouse_b,7,True,76,-8.0
+Value Iteration,0.7,warehouse_b,8,True,55,1.6
+Value Iteration,0.7,warehouse_b,9,True,72,-8.6
+Value Iteration,0.7,warehouse_c,0,True,57,-5.25
+Value Iteration,0.7,warehouse_c,1,True,100,-11.05
+Value Iteration,0.7,warehouse_c,2,True,36,1.35
+Value Iteration,0.7,warehouse_c,3,True,39,-2.45
+Value Iteration,0.7,warehouse_c,4,True,56,-1.65
+Value Iteration,0.7,warehouse_c,5,True,68,-3.85
+Value Iteration,0.7,warehouse_c,6,True,64,-1.45
+Value Iteration,0.7,warehouse_c,7,True,50,-1.05
+Value Iteration,0.7,warehouse_c,8,False,100,-19.3
+Value Iteration,0.7,warehouse_c,9,False,100,-26.9
